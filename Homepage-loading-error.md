@@ -17,9 +17,10 @@ If you can't make the website load and you are sure that the website loads for o
 
 In the Android App settings, force close the app, this will reset the cookies and may help
 
-### Change User-Agent
+### Disconnect VPN or add API Key
 
-In the Settings inside the App, change the User-Agent to one of the following (**Remember to backup the User-Agent value to be able to put it back after testing if this didn't help**):
+It may be that you are running into rate limits with the API. This may be because you are using a VPN or just because the app is doing a lot of request.
 
-- `Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N)`
-- `Mozilla/5.0 (Linux; Android 15; sdk_gphone64_x86_64 Build/AE3A.240806.036; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/131.0.6778.104 Mobile Safari/537.36`
+The easiest way to temporarily fix this is by disconnecting from the VPN and see if it works.
+
+If a VPN connection is a must, then adding an API key in the Settings will help with the rate limits.
